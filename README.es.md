@@ -6,7 +6,7 @@ Utilizada por [4Geeks.com](https://4geeks.com/) y los estudiantes de [4Geeks Aca
 
 ### Empezando:
 
-> 📦 Asegúrate de usar al menos la versión 20 de Node.
+> 📦 Asegúrate de usar al menos la Cersión 20 de Node.           <------- Error tipográfico.
 
 1. Instala las dependencias del paquete node escribiendo: `$ npm install`
 
